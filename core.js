@@ -3,6 +3,9 @@
  * Integrity Evidence - Package Integrity Assessment Core Engine
  */
 
+(function() {
+'use strict';
+
 const PackageTypes = {
   CARDBOARD: { id: 'cardboard', name: '纸箱', baseline: 100 },
   BUBBLE_BAG: { id: 'bubble_bag', name: '气泡袋', baseline: 95 },
@@ -441,3 +444,5 @@ if (typeof window !== 'undefined') {
     DefaultScenario
   };
 }
+
+})(); // End of IIFE wrapper
